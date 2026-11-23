@@ -15,6 +15,7 @@
 Pawse is a desktop Pomodoro timer: work in focused sessions, take short breaks, and earn a long break after four sessions. A pixel-art cat keeps you company, reacts to how your sessions go, and can be petted during breaks.
 
 - **Three companions, three rhythms:** Tux (25 / 5 / 20 min), Ginger (15 / 3 / 12 min), and Void (50 / 10 / 40 min): work / short break / long break.
+- **A cat that talks back:** during breaks your companion cheers your progress, notices your streaks, personal bests and comebacks, and even says hello on holidays.
 - **Never lose your progress:** if the app or your computer shuts down unexpectedly, your focus time is kept and you can pick up where you left off.
 - **Strict Mode:** optionally lock pausing and skipping once a session starts.
 - **Stats and streaks:** daily focus time, weekly activity, streaks, and personal bests.
@@ -30,13 +31,12 @@ Get the files from the **[latest release](https://github.com/educ-jkescritor/Paw
 
 | Your computer | Download | Notes |
 | :--- | :--- | :--- |
-| **Windows 10 / 11** (64-bit) | `Pawse-Setup-<version>.exe` | Installer. Updates itself from inside the app |
-| **Mac with Apple Silicon** (M1, M2, M3…) | `Pawse-<version>-arm64.dmg` | *Preview* (see below) |
-| **Mac with an Intel processor** | `Pawse-<version>.dmg` (no `arm64` in the name) | *Preview* |
-| **Linux, any distribution** (64-bit) | `Pawse-<version>.AppImage` | *Preview*. Runs without installing; updates itself from inside the app |
-| **Linux: Ubuntu, Debian, Mint** (64-bit) | `pawse_<version>_amd64.deb` | *Preview*. Installs like a normal app |
+| **Windows 10 / 11** (64-bit) | [`PawseSetup.exe`](https://github.com/educ-jkescritor/Pawse-Releases/releases/latest/download/PawseSetup.exe) | Installer. Updates itself from inside the app |
+| **Mac** (Apple Silicon M1, M2, M3… **and** Intel) | [`Pawse.dmg`](https://github.com/educ-jkescritor/Pawse-Releases/releases/latest/download/Pawse.dmg) | *Preview* (see below). One file for every Mac |
+| **Linux, any distribution** (64-bit) | [`Pawse.AppImage`](https://github.com/educ-jkescritor/Pawse-Releases/releases/latest/download/Pawse.AppImage) | *Preview*. Runs without installing; updates itself from inside the app |
+| **Linux: Ubuntu, Debian, Mint** (64-bit) | [`Pawse.deb`](https://github.com/educ-jkescritor/Pawse-Releases/releases/latest/download/Pawse.deb) | *Preview*. Installs like a normal app |
 
-Not sure which Mac you have? Apple menu  → **About This Mac**: "Chip: Apple M…" means Apple Silicon; "Processor: Intel…" means Intel.
+The file names never change between versions: the links above always download the newest release.
 
 The other files in each release (`latest*.yml`, `.blockmap`, `.zip`) are used by the in-app updater; you don't need to download them.
 
@@ -47,17 +47,17 @@ The other files in each release (`latest*.yml`, `.blockmap`, `.zip`) are used by
 ## Install
 
 ### Windows
-1. Run `Pawse-Setup-<version>.exe`.
+1. Run `PawseSetup.exe`.
 2. Windows may show **"Windows protected your PC"**. This appears because the installer isn't code-signed yet; it is not a virus warning. Click **More info → Run anyway**.
 
 ### macOS (13 Ventura or newer)
 1. Open the `.dmg` and drag **Pawse** into **Applications**.
-2. The first time you open it, macOS may say **"Pawse can't be opened"** or **"is damaged"**. This is because the app isn't signed with an Apple Developer ID yet. Go to **System Settings → Privacy & Security**, scroll down, and click **Open Anyway**.
+2. The first time you open it, macOS may say **"Pawse can't be opened"** or **"Apple could not verify Pawse"**. This is because the app isn't signed with an Apple Developer ID yet. Go to **System Settings → Privacy & Security**, scroll down, and click **Open Anyway**.
 3. Closing the window keeps Pawse in the Dock; quit with **Cmd+Q**.
 
 ### Linux
-- **AppImage:** make it executable and run it: `chmod +x Pawse-<version>.AppImage && ./Pawse-<version>.AppImage`. On Ubuntu 22.04 and newer you may need `libfuse2` (`sudo apt install libfuse2`, or `libfuse2t64` on 24.04). If it fails with a sandbox error on Ubuntu 24.04+, use the `.deb` instead.
-- **.deb:** `sudo apt install ./pawse_<version>_amd64.deb`, then open **Pawse** from your app menu.
+- **AppImage:** make it executable and run it: `chmod +x Pawse.AppImage && ./Pawse.AppImage`. On Ubuntu 22.04 and newer you may need `libfuse2` (`sudo apt install libfuse2`, or `libfuse2t64` on 24.04). If it fails with a sandbox error on Ubuntu 24.04+, use the `.deb` instead.
+- **.deb:** `sudo apt install ./Pawse.deb`, then open **Pawse** from your app menu.
 - On Wayland desktops, "always on top" and the floating widgets may not stay above other windows.
 
 ---
