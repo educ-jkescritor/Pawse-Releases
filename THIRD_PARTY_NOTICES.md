@@ -113,26 +113,29 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ## Sounds
 
-> **Status: sources pending.** The origin and license of each sound are being confirmed and recorded in the team's asset register. This section will list, for each file, its creator or source and its license (with the attribution text where the license requires one).
+The 17 sound assets below use recordings whose publisher pages identify them as **[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)** (checked 2026-11-17). Pawse's source-to-asset mapping comes from the team's supplied sound list. Where a sound combines recordings, every listed contributor is credited.
+
+Pawse has edited, mixed, converted and/or adjusted the levels of these recordings. CC0 permits copying, modification, redistribution and commercial use without required attribution; the credits below are voluntary. The original CC0 material remains available under CC0 and is not made exclusive by Pawse's application license. CC0 does not waive third-party privacy, publicity, patent or trademark rights, provide an ownership warranty, or imply creator endorsement.
 
 | File (`src/assets/sounds/`) | Used for | Creator / source | License |
 | :--- | :--- | :--- | :--- |
-| `alarm-new.wav` | End-of-phase alarm and auto-start chime | pending | pending |
-| `bubble-pop.wav` | Speech bubble pop (Settings → Bubble Sounds) | pending | pending |
-| `bgm-brown-noise.mp3` | Background ambience | pending | pending |
-| `click-button.mp3` | Interface button clicks | pending | pending |
-| `click-titlebar-button.mp3` | Title-bar button clicks | pending | pending |
-| `tick-new.mp3` | Timer ticking | pending | pending |
-| `purr.mp3` | Petting purr | pending | pending |
-| `tux-focus.mp3` | Tux focus activity | pending | pending |
-| `tux-idle.mp3` | Tux idle activity | pending | pending |
-| `tux-break-new.wav` | Tux break / petting | pending | pending |
-| `ginger-focus.mp3` | Ginger focus activity | pending | pending |
-| `ginger-idle.mp3` | Ginger idle activity | pending | pending |
-| `ginger-break-new.mp3` | Ginger break / petting | pending | pending |
-| `void-focus.mp3` | Void focus activity | pending | pending |
-| `void-idle.mp3` | Void idle activity | pending | pending |
-| `void-break-new.mp3` | Void break / petting | pending | pending |
+| `alarm.wav` | End-of-phase alarm and auto-start chime | [metalfortress — jingle_little_achievement1.wav](https://freesound.org/people/metalfortress/sounds/611788/) | CC0 1.0 |
+| `bgm-brown-noise.mp3` | Background ambience | [georgedyer — 01 Brown Noise.mp3](https://freesound.org/people/georgedyer/sounds/171552/) | CC0 1.0 |
+| `bubble-pop.wav` | Speech bubble pop | [Reitanna Seishin (Reitanna) — mouth pop2.wav](https://freesound.org/people/Reitanna/sounds/323740/) | CC0 1.0 |
+| `bubble-voice.wav` | Cartoon voice during message typing | [NickReffin — Cartoon Phone Voice](https://freesound.org/people/NickReffin/sounds/184447/) | CC0 1.0 |
+| `click-button.wav` | Interface button clicks | [el_boss — UI Button Click](https://freesound.org/people/el_boss/sounds/677861/) | CC0 1.0 |
+| `click-titlebar-button.wav` | Titlebar and dock clicks | [brnck — Button click.wav](https://freesound.org/people/brnck/sounds/257357/) | CC0 1.0 |
+| `tick.wav` | Timer ticking | [Foxfire- — Click / Tick / Menu Navigation](https://freesound.org/people/Foxfire-/sounds/702168/) | CC0 1.0 |
+| `purr.mp3` | Focus purring | [cribbler — Cat_purr.wav](https://freesound.org/people/cribbler/sounds/511453/) | CC0 1.0 |
+| `tux-focus.wav` | Tux focus activity (mixed sources) | [foxboyprower — mew22.wav](https://freesound.org/people/foxboyprower/sounds/512625/); [Ashe Kirk / Owlish Media (OwlStorm) — Drink Sip and Swallow](https://freesound.org/people/OwlStorm/sounds/320139/); [EverydayEldritch — sip and mouth swish.wav](https://freesound.org/people/EverydayEldritch/sounds/627922/); [Psychic5 — Sipping.ogg](https://freesound.org/people/Psychic5/sounds/620093/) | CC0 1.0 |
+| `tux-idle.wav` | Tux idle activity | [nomiqbomi — Squish 5](https://freesound.org/people/nomiqbomi/sounds/578806/) | CC0 1.0 |
+| `tux-break.wav` | Tux break / petting | [doubleDog — meowmeow.wav](https://freesound.org/people/doubleDog/sounds/703242/) | CC0 1.0 |
+| `ginger-focus.wav` | Ginger focus activity | [cribbler — Cat_purr.wav](https://freesound.org/people/cribbler/sounds/511453/) | CC0 1.0 |
+| `ginger-idle.wav` | Ginger idle activity (mixed sources) | [RowanT.Films — Mat Hitting Floor/Thud Sound Effect](https://freesound.org/people/RowanT.Films/sounds/496000/); [zevcuk — cartoon blinking](https://freesound.org/people/zevcuk/sounds/348845/) | CC0 1.0 |
+| `ginger-break.wav` | Ginger break / petting (mixed sources) | [swatkamus — Kitty Meow.wav](https://freesound.org/people/swatkamus/sounds/260179/); [kyles — finger tap table counter wood various.wav](https://freesound.org/people/kyles/sounds/452621/) | CC0 1.0 |
+| `void-focus.wav` | Void focus activity (mixed sources) | [Bertsz — Match strike](https://freesound.org/people/Bertsz/sounds/524306/); [1bob — paper](https://freesound.org/people/1bob/sounds/651514/); [yatoimtop — PageTurn.wav](https://freesound.org/people/yatoimtop/sounds/346835/); [Ym_The_Cosmic — Flipping Page Back](https://freesound.org/people/Ym_The_Cosmic/sounds/858467/) | CC0 1.0 |
+| `void-idle.wav` | Void idle activity | [Mihacappy — 412_blink_on.wav](https://freesound.org/people/Mihacappy/sounds/874249/) | CC0 1.0 |
+| `void-break.wav` | Void break / petting | [Joseph SARDIN / BigSoundBank — Little Meow of a Cat #1](https://bigsoundbank.com/little-meow-of-a-cat-s0494.html) | CC0 1.0 |
 
 ---
 
