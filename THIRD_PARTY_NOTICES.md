@@ -1,6 +1,6 @@
 # Pawse — Third-Party Notices
 
-Pawse is copyright © 2026 Pawse, all rights reserved (see `LICENSE`). It includes the fonts, sounds, and software below, which were made by others. They are **not** owned by Pawse and are used under their own licenses, which this file reproduces or points to. Nothing in Pawse's license limits the rights these licenses give you for these components.
+Pawse is copyright © 2026 the PAWSE team (meowskrrt), all rights reserved (see `LICENSE`). It includes the fonts, sounds, and software below, which were made by others. They are **not** owned by the PAWSE team and are used under their own licenses, which this file reproduces or points to. Nothing in Pawse's license limits the rights these licenses give you for these components.
 
 Contents: [Fonts](#fonts) · [Sounds](#sounds) · [Application runtime](#application-runtime-electron-and-chromium) · [Software packages](#software-packages)
 
