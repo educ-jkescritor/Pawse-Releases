@@ -113,7 +113,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ## Sounds
 
-The 17 sound assets below use recordings whose publisher pages identify them as **[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)** (checked 2026-11-17). Pawse's source-to-asset mapping comes from the team's supplied sound list. Where a sound combines recordings, every listed contributor is credited.
+The 19 sound assets below use recordings whose publisher pages identify them as **[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)** (checked 2026-11-17). Pawse's source-to-asset mapping comes from the team's supplied sound list. Where a sound combines recordings, every listed contributor is credited.
 
 Pawse has edited, mixed, converted and/or adjusted the levels of these recordings. CC0 permits copying, modification, redistribution and commercial use without required attribution; the credits below are voluntary. The original CC0 material remains available under CC0 and is not made exclusive by Pawse's application license. CC0 does not waive third-party privacy, publicity, patent or trademark rights, provide an ownership warranty, or imply creator endorsement.
 
@@ -134,6 +134,8 @@ Pawse has edited, mixed, converted and/or adjusted the levels of these recording
 | `ginger-idle.wav` | Ginger idle activity (mixed sources) | [RowanT.Films — Mat Hitting Floor/Thud Sound Effect](https://freesound.org/people/RowanT.Films/sounds/496000/); [zevcuk — cartoon blinking](https://freesound.org/people/zevcuk/sounds/348845/) | CC0 1.0 |
 | `ginger-break.wav` | Ginger break / petting (mixed sources) | [swatkamus — Kitty Meow.wav](https://freesound.org/people/swatkamus/sounds/260179/); [kyles — finger tap table counter wood various.wav](https://freesound.org/people/kyles/sounds/452621/) | CC0 1.0 |
 | `void-focus.wav` | Void focus activity (mixed sources) | [Bertsz — Match strike](https://freesound.org/people/Bertsz/sounds/524306/); [1bob — paper](https://freesound.org/people/1bob/sounds/651514/); [yatoimtop — PageTurn.wav](https://freesound.org/people/yatoimtop/sounds/346835/); [Ym_The_Cosmic — Flipping Page Back](https://freesound.org/people/Ym_The_Cosmic/sounds/858467/) | CC0 1.0 |
+| `void-close-book.wav` | Void transition into a break (closing the book) | [Ym_The_Cosmic — Flipping Page Back](https://freesound.org/people/Ym_The_Cosmic/sounds/858467/) | CC0 1.0 |
+| `void-open-book.wav` | Void transition into focus (opening the book) | [yatoimtop — PageTurn.wav](https://freesound.org/people/yatoimtop/sounds/346835/) | CC0 1.0 |
 | `void-idle.wav` | Void idle activity | [Mihacappy — 412_blink_on.wav](https://freesound.org/people/Mihacappy/sounds/874249/) | CC0 1.0 |
 | `void-break.wav` | Void break / petting | [Joseph SARDIN / BigSoundBank — Little Meow of a Cat #1](https://bigsoundbank.com/little-meow-of-a-cat-s0494.html) | CC0 1.0 |
 
