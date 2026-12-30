@@ -1,0 +1,89 @@
+name: Bug report
+description: Something in Pawse doesn't work as it should.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make Pawse better! Issues here are **public**: please don't include personal details (your name, email, or file paths with your username).
+        Install or startup problem? Check the [FAQ](https://github.com/educ-jkescritor/Pawse-Releases#faq-and-troubleshooting) first.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe the problem.
+      placeholder: When I pause during a break, the cat keeps moving…
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can we make it happen too?
+      placeholder: |
+        1. Choose Tux
+        2. Start a session and wait for the break
+        3. Click Pause
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Linux (.deb)
+        - Linux (AppImage)
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: Operating system version
+      placeholder: e.g. Windows 11 23H2, macOS 15.2, Ubuntu 24.04
+  - type: input
+    id: version
+    attributes:
+      label: Pawse version
+      description: Shown in **Settings → About**.
+      placeholder: e.g. v1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: companion
+    attributes:
+      label: Companion
+      options:
+        - Tux
+        - Ginger
+        - Void
+        - Not related to a companion
+  - type: dropdown
+    id: strict
+    attributes:
+      label: Was Strict Mode on?
+      options:
+        - "No"
+        - "Yes"
+        - Not sure
+  - type: textarea
+    id: log
+    attributes:
+      label: Log file (optional, but very helpful)
+      description: |
+        Pawse keeps a log of app events and errors on your computer: `logs/pawse.log` in its app-data folder (`%APPDATA%\pawse` on Windows, `~/Library/Application Support/pawse` on macOS, `~/.config/pawse` on Linux). It records app events and errors and is designed to leave out your session history and personal details (folder paths are hidden), but please look it over before posting: issues are public. Drag the file here, or paste the lines from around the time of the problem.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or anything else
+      description: Drag images here if they help show the problem.

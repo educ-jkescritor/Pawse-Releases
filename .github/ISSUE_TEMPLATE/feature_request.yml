@@ -1,0 +1,35 @@
+name: Feature idea
+description: Suggest something new for Pawse.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for the idea! Ideas here are **public**, so please leave out personal details.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would it help with?
+      description: The situation or problem behind the idea.
+      placeholder: I often forget to drink water during long sessions…
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What should Pawse do?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Timer and sessions
+        - Companions and animations
+        - Sounds
+        - Stats and dashboard
+        - Widgets
+        - Settings
+        - Something else
