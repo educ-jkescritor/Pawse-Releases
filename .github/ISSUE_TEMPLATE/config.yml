@@ -1,8 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Security problem
-    url: https://github.com/educ-jkescritor/Pawse-Releases/blob/main/SECURITY.md
-    about: Please report security problems privately by email, not in a public issue.
   - name: FAQ and troubleshooting
     url: https://github.com/educ-jkescritor/Pawse-Releases#faq-and-troubleshooting
     about: Answers to the most common install and startup questions.
