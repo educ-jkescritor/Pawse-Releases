@@ -64,9 +64,9 @@ The other files in each release (`latest*.yml`, `.blockmap`, `.zip`) are used by
 
 ## Updates
 
-Open **Settings → Check for Updates**:
-- **Windows and Linux AppImage:** the update downloads inside the app; click **Restart & Update**.
-- **macOS and Linux `.deb`:** a **Download** button opens the [Pawse website](https://trypawse.vercel.app), which offers the right installer; install it over the old version. Your stats are kept.
+Pawse checks for updates by itself (shortly after it opens, then every hour), and you can also check in **Settings → Check for Updates**:
+- **Windows and Linux AppImage:** the update downloads in the background and installs when you close Pawse, or right away with **Restart & Update**.
+- **macOS and Linux `.deb`:** Pawse shows a notification once per new version; its **Download** button opens the [Pawse website](https://trypawse.vercel.app), which offers the right installer. Install it over the old version. Your stats are kept.
 
 ---
 
@@ -74,7 +74,8 @@ Open **Settings → Check for Updates**:
 
 - Pawse needs **no account** and works **offline**.
 - Your sessions and stats are stored **only on your computer**, in Pawse's app-data folder (`%APPDATA%\pawse` on Windows, `~/Library/Application Support/pawse` on macOS, `~/.config/pawse` on Linux).
-- Pawse only goes online when **you** ask it to: when you click **Check for Updates** (it reads this GitHub page), or open a link. There is no tracking or analytics.
+- Pawse goes online only to check this GitHub page for a new version (automatically, shortly after it opens and then every hour) and when you open a link. It sends no personal data, and there is no tracking or analytics.
+- Pawse also keeps a small log file (`logs/pawse.log` in the same folder) to help fix problems you report. It contains app events and errors, never your session history or personal details, and it never leaves your computer.
 - Uninstalling the app does not delete that folder; delete it yourself if you want your stats gone.
 
 ---
