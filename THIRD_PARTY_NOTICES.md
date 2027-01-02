@@ -113,7 +113,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ## Sounds
 
-The 19 sound assets below use recordings whose publisher pages identify them as **[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)** (checked 2026-11-17). Pawse's source-to-asset mapping comes from the team's supplied sound list. Where a sound combines recordings, every listed contributor is credited.
+The 23 sound assets below use recordings whose publisher pages identify them as **[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)** (checked 2026-11-17; Ginger transition sources added 2026-12-30; Ginger break sources replaced, Ginger work and Tux and Void transition sources added 2026-12-31). Pawse's source-to-asset mapping comes from the team's supplied sound list. Where a sound combines recordings, every listed contributor is credited.
 
 Pawse has edited, mixed, converted and/or adjusted the levels of these recordings. CC0 permits copying, modification, redistribution and commercial use without required attribution; the credits below are voluntary. The original CC0 material remains available under CC0 and is not made exclusive by Pawse's application license. CC0 does not waive third-party privacy, publicity, patent or trademark rights, provide an ownership warranty, or imply creator endorsement.
 
@@ -129,15 +129,19 @@ Pawse has edited, mixed, converted and/or adjusted the levels of these recording
 | `purr.mp3` | Focus purring | [cribbler — Cat_purr.wav](https://freesound.org/people/cribbler/sounds/511453/) | CC0 1.0 |
 | `tux-focus.wav` | Tux focus activity (mixed sources) | [foxboyprower — mew22.wav](https://freesound.org/people/foxboyprower/sounds/512625/); [Ashe Kirk / Owlish Media (OwlStorm) — Drink Sip and Swallow](https://freesound.org/people/OwlStorm/sounds/320139/); [EverydayEldritch — sip and mouth swish.wav](https://freesound.org/people/EverydayEldritch/sounds/627922/); [Psychic5 — Sipping.ogg](https://freesound.org/people/Psychic5/sounds/620093/) | CC0 1.0 |
 | `tux-idle.wav` | Tux idle activity | [nomiqbomi — Squish 5](https://freesound.org/people/nomiqbomi/sounds/578806/) | CC0 1.0 |
-| `tux-break.wav` | Tux break / petting | [doubleDog — meowmeow.wav](https://freesound.org/people/doubleDog/sounds/703242/) | CC0 1.0 |
-| `ginger-focus.wav` | Ginger focus activity | [cribbler — Cat_purr.wav](https://freesound.org/people/cribbler/sounds/511453/) | CC0 1.0 |
+| `tux-break.wav` | Tux break / petting | [Abir19 — cat;meow;throaty.wav](https://freesound.org/people/Abir19/sounds/629502/); [amauri8BIT — Flirty Kawaii Lick](https://freesound.org/people/amauri8BIT/sounds/795084/) | CC0 1.0 |
+| `tux-work-to-idle.wav` | Tux work-to-idle transition (slurp and cup clink) | [deleted_user_2104797 — Slurp.wav](https://freesound.org/people/deleted_user_2104797/sounds/166158/); [kikuchiyo — ceramicCups7.wav](https://freesound.org/people/kikuchiyo/sounds/214193/) | CC0 1.0 |
+| `tux-idle-to-work.wav` | Tux idle-to-work transition (first sip) | [deleted_user_2104797 — Slurp.wav](https://freesound.org/people/deleted_user_2104797/sounds/166158/) | CC0 1.0 |
+| `ginger-work.wav` | Ginger focus activity | [ArcticWanderer — Cat snoring](https://freesound.org/people/ArcticWanderer/sounds/811963/) | CC0 1.0 |
 | `ginger-idle.wav` | Ginger idle activity (mixed sources) | [RowanT.Films — Mat Hitting Floor/Thud Sound Effect](https://freesound.org/people/RowanT.Films/sounds/496000/); [zevcuk — cartoon blinking](https://freesound.org/people/zevcuk/sounds/348845/) | CC0 1.0 |
-| `ginger-break.wav` | Ginger break / petting (mixed sources) | [swatkamus — Kitty Meow.wav](https://freesound.org/people/swatkamus/sounds/260179/); [kyles — finger tap table counter wood various.wav](https://freesound.org/people/kyles/sounds/452621/) | CC0 1.0 |
+| `ginger-break.wav` | Ginger break / petting (replacement mix, 2026-12-31) | [cazadordoblekatana — 38-CatMeow.wav](https://freesound.org/people/cazadordoblekatana/sounds/429115/); [StarSoundzzz — window squeak](https://freesound.org/people/StarSoundzzz/sounds/878007/); [canberries4 — doit_1](https://freesound.org/people/canberries4/sounds/868109/) | CC0 1.0 |
+| `ginger-work-to-idle.wav` | Ginger work-to-idle transition (mixed sources) | [shaino123 — Cartoon Blink (Xylophone)](https://freesound.org/people/shaino123/sounds/695547/); [zembacraftworks — Canvas Dropcloth Snap 2](https://freesound.org/people/zembacraftworks/sounds/428336/); [farzyno — Cartoon Jump.wav](https://freesound.org/people/farzyno/sounds/661297/) | CC0 1.0 |
+| `ginger-idle-to-work.wav` | Ginger idle-to-work transition (mixed sources) | [s0cket — anime ear twitch](https://freesound.org/people/s0cket/sounds/788226/); [shaino123 — Cartoon Blink (Xylophone)](https://freesound.org/people/shaino123/sounds/695547/); [zembacraftworks — Canvas Dropcloth Snap 2](https://freesound.org/people/zembacraftworks/sounds/428336/) | CC0 1.0 |
 | `void-focus.wav` | Void focus activity (mixed sources) | [Bertsz — Match strike](https://freesound.org/people/Bertsz/sounds/524306/); [1bob — paper](https://freesound.org/people/1bob/sounds/651514/); [yatoimtop — PageTurn.wav](https://freesound.org/people/yatoimtop/sounds/346835/); [Ym_The_Cosmic — Flipping Page Back](https://freesound.org/people/Ym_The_Cosmic/sounds/858467/) | CC0 1.0 |
-| `void-close-book.wav` | Void transition into a break (closing the book) | [Ym_The_Cosmic — Flipping Page Back](https://freesound.org/people/Ym_The_Cosmic/sounds/858467/) | CC0 1.0 |
-| `void-open-book.wav` | Void transition into focus (opening the book) | [yatoimtop — PageTurn.wav](https://freesound.org/people/yatoimtop/sounds/346835/) | CC0 1.0 |
 | `void-idle.wav` | Void idle activity | [Mihacappy — 412_blink_on.wav](https://freesound.org/people/Mihacappy/sounds/874249/) | CC0 1.0 |
 | `void-break.wav` | Void break / petting | [Joseph SARDIN / BigSoundBank — Little Meow of a Cat #1](https://bigsoundbank.com/little-meow-of-a-cat-s0494.html) | CC0 1.0 |
+| `void-work-to-idle.wav` | Void work-to-idle transition (book closing) | [salo_c_r_711 — 004-Cerrar_Libro.wav](https://freesound.org/people/salo_c_r_711/sounds/446702/) | CC0 1.0 |
+| `void-idle-to-work.wav` | Void idle-to-work transition (opening the book) | [LilMati — Page Turn 04](https://freesound.org/people/LilMati/sounds/397551/) | CC0 1.0 |
 
 ---
 
@@ -979,9 +983,9 @@ SOFTWARE.
 Copyright (c) 2017, Ryan Zimmerman <opensrc@ryanzim.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of
-this software and associated documentation files (the 'Software'), to deal in
-the Software without restriction, including without limitation the rights to
-use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+this software and associated documentation files (the 'Software'), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
 the Software, and to permit persons to whom the Software is furnished to do so,
 subject to the following conditions:
 
